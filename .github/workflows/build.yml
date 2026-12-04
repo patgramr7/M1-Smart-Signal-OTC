@@ -23,7 +23,7 @@ jobs:
           gradle-version: '8.9'
       - name: Extract Android project
         run: |
-          unzip -q M1-Smart-Signal-OTC-starter.zip -d project
+          unzip -q M1-Smart-Signal-OTC_ScreenCapture_Project.zip -d project
 
       - name: Build APK
         run: |

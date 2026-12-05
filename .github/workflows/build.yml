@@ -27,7 +27,7 @@ jobs:
 
       - name: Build APK
         run: |
-          cd project
+          cd project/M1-Smart-Signal-OTC
           gradle assembleDebug
 
       - name: Upload APK
